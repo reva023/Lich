@@ -1,6 +1,6 @@
 # Lich
 
-A dark, macOS-style gallery app for Windows, built with Python and PySide6.
+A dark gallery app for Windows, built with Python and PySide6.
 
 ## Features
 
